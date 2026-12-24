@@ -7,11 +7,7 @@ when_to_use: >
   job search", "focus career", "start a new session with career navigator".
 ---
 
-Run when the user opens a new Cowork session with Career Navigator, **or** when they have scheduled this skill via Cowork **`/schedule`** (optional — for tighter proactive critical checks).
-
-**Host integration:** Claude Cowork’s **`SessionStart`** hook (see `hooks/hooks.json`) injects `hooks/context/session-start.md` so this workflow is explicitly requested at session open. If the user invokes this skill manually without that hook, follow the same steps below.
-
-**Manual fallback:** In environments where the `SessionStart` hook does not auto-fire reliably, run `/career-navigator:focus-career` at the start of the task/session.
+Run the checks below when the user requests them or when Cowork invokes this skill via `/schedule`. The `SessionStart` hook is currently disabled. Users can run `/career-navigator:focus-career` at the start of a new session.
 
 This skill is the **critical-only** counterpart to `daily-schedule`. It does **not** replace the daily digest.
 

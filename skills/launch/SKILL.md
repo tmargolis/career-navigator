@@ -17,6 +17,10 @@ The working directory (or relevant sub-directory) should be configured as the us
 
 ## Workflow
 
+When setup is complete, include this reminder in the closing message without running the check during setup:
+
+> To check for urgent deadlines and follow-ups, run `/career-navigator:focus-career` at the start of each new session. Automatic startup checks are currently disabled.
+
 ### Connector pattern (apply to steps 3–7)
 
 | Step | What to do |
