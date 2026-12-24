@@ -575,7 +575,8 @@ and startup-behavior fixes.
 - `search-jobs`/`job-scout` trajectory consumption is explicit in output.
 
 #### Tests
-- Run startup manually with new command:
+- With `SessionStart` disabled, finish `/career-navigator:launch`. Confirm the closing message shows `/career-navigator:focus-career` without running it during setup.
+- Open a new session with the same job search folder and run `/career-navigator:focus-career`:
   - Confirm skill invoked is `focus-career`.
   - Confirm critical-only output format is unchanged.
 - Run startup with backward alias:
